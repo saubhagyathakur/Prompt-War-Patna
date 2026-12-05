@@ -1,0 +1,6 @@
+{
+  "name": "FasalMitra Bihar",
+  "description": "Offline-first AI crop doctor, Katha-Bigha dosage calculator, and field advisor built for farmers in Bihar.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
